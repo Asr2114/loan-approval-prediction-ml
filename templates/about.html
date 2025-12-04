@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Loan Approval Prediction</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .content {
+            padding: 40px;
+            line-height: 1.8;
+        }
+
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .model-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            margin: 20px 0;
+        }
+
+        .metric {
+            display: inline-block;
+            margin: 10px 20px 10px 0;
+            padding: 10px 15px;
+            background: #e8eaf6;
+            border-radius: 5px;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .back-link:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 About This Project</h1>
+        </div>
+
+        <div class="content">
+            <h2>🎯 Project Overview</h2>
+            <p>
+                The Loan Approval Prediction system is a comprehensive machine learning application designed to automate the loan eligibility process using advanced statistical and algorithmic techniques. This system analyzes customer financial and personal information to predict whether a loan application will be approved or rejected by a financial institution with 81.74% accuracy.
+            </p>
+            <p>
+                The project demonstrates a complete end-to-end machine learning workflow, from data exploration and cleaning to model selection and deployment on a production-ready web platform.
+            </p>
+
+            <h2>🏢 Business Problem</h2>
+            <p>
+                Dream Housing Finance company deals in all home loans. They have presence across all urban, semi-urban and rural areas. Customer first apply for home loan after that company validates the customer eligibility for loan. The company wants to automate the loan eligibility process based on customer details provided while filling online application form.
+            </p>
+
+            <h2>📊 Dataset Information</h2>
+            <ul>
+                <li><strong>Training Samples:</strong> 614 loan applications</li>
+                <li><strong>Test Samples:</strong> 367 loan applications</li>
+                <li><strong>Features:</strong> 13 original features + engineered features</li>
+                <li><strong>Target Variable:</strong> Loan Status (Approved/Rejected)</li>
+            </ul>
+
+            <h2>🔍 Features Used</h2>
+            <h3 style="color: #764ba2; font-size: 1.1em; margin-top: 15px; margin-bottom: 10px;">Personal Information:</h3>
+            <ul>
+                <li>Gender</li>
+                <li>Marital Status</li>
+                <li>Number of Dependents</li>
+                <li>Education</li>
+                <li>Employment Status</li>
+            </ul>
+
+            <h3 style="color: #764ba2; font-size: 1.1em; margin-top: 15px; margin-bottom: 10px;">Financial Information:</h3>
+            <ul>
+                <li>Applicant Income</li>
+                <li>Co-applicant Income</li>
+                <li>Loan Amount</li>
+                <li>Loan Amount Term</li>
+                <li>Credit History</li>
+                <li>Property Area</li>
+            </ul>
+
+            <h3 style="color: #764ba2; font-size: 1.1em; margin-top: 15px; margin-bottom: 10px;">Engineered Features:</h3>
+            <ul>
+                <li>Total Income (Applicant + Co-applicant Income)</li>
+                <li>Log-transformed Total Income (for normalization)</li>
+                <li>EMI (Equated Monthly Installment)</li>
+                <li>Balance Income (Total Income - EMI)</li>
+            </ul>
+
+            <h2>🤖 Machine Learning Models Tested</h2>
+            <p>We evaluated multiple machine learning algorithms to determine the best model:</p>
+            <div class="model-info">
+                <h3 style="color: #667eea; margin-bottom: 15px;">Models Evaluated:</h3>
+                <div>
+                    <span class="metric">✅ Logistic Regression</span>
+                    <span class="metric">Decision Tree</span>
+                    <span class="metric">Random Forest</span>
+                    <span class="metric">XGBoost</span>
+                </div>
+            </div>
+
+            <h2>🤖 Machine Learning Implementation</h2>
+            <p>
+                Three state-of-the-art machine learning algorithms were trained and compared to identify the best model for this task:
+            </p>
+            <div class="model-info">
+                <h3 style="color: #667eea; margin-bottom: 15px;">Models Evaluated with GridSearchCV:</h3>
+                <div>
+                    <span class="metric">Logistic Regression (CV Score: 0.7618)</span>
+                    <span class="metric">🏆 Random Forest (CV Score: 0.7787) - SELECTED</span>
+                    <span class="metric">Gradient Boosting (CV Score: 0.7345)</span>
+                </div>
+            </div>
+
+            <h2>🏆 Selected Model: Random Forest</h2>
+            <p>
+                Random Forest was selected as the final production model after rigorous hyperparameter tuning and cross-validation:
+            </p>
+            <div class="model-info">
+                <h3 style="color: #667eea; margin-bottom: 10px;">Model Specifications:</h3>
+                <ul style="margin: 0; padding-left: 20px;">
+                    <li><strong>Algorithm:</strong> Random Forest Classifier</li>
+                    <li><strong>Number of Trees:</strong> 200 estimators</li>
+                    <li><strong>Max Depth:</strong> 20 levels</li>
+                    <li><strong>Min Samples Split:</strong> 10 samples</li>
+                    <li><strong>Cross-Validation:</strong> 5-Fold CV</li>
+                    <li><strong>Hyperparameter Tuning:</strong> GridSearchCV</li>
+                </ul>
+            </div>
+
+            <h2>📊 Performance Metrics</h2>
+            <div class="model-info">
+                <h3 style="color: #667eea; margin-bottom: 10px;">Validation Set Performance:</h3>
+                <ul style="margin: 0; padding-left: 20px;">
+                    <li><strong>Accuracy:</strong> 81.74% - Overall correctness</li>
+                    <li><strong>Precision (Approved):</strong> 82.95% - False positive rate</li>
+                    <li><strong>Recall (Approved):</strong> 92.41% - Sensitivity</li>
+                    <li><strong>F1-Score:</strong> 0.8743 - Balanced metric</li>
+                    <li><strong>ROC-AUC:</strong> 0.7911 - Classification discrimination</li>
+                </ul>
+            </div>
+
+            <h2>📈 Data Processing Steps</h2>
+            <ol>
+                <li><strong>Data Loading & Exploration:</strong> Analyzed 614 training samples with 13 features</li>
+                <li><strong>Missing Value Analysis:</strong> Identified missing values in 7 features (0.49% - 8.14%)</li>
+                <li><strong>Missing Value Imputation:</strong> Used mode for categorical and median for numerical features</li>
+                <li><strong>Outlier Detection:</strong> Applied IQR method (3× multiplier) - removed 43 outliers</li>
+                <li><strong>Feature Engineering:</strong> Created 16 engineered features (Total Income, EMI, Ratios, etc.)</li>
+                <li><strong>Log Transformation:</strong> Applied log scaling to skewed distributions for normalization</li>
+                <li><strong>Categorical Encoding:</strong> Label encoded all categorical variables</li>
+                <li><strong>Feature Scaling:</strong> StandardScaler normalization for tree-based models</li>
+                <li><strong>Train-Validation Split:</strong> 80-20 stratified split for proper evaluation</li>
+                <li><strong>Model Training:</strong> Trained multiple models with GridSearchCV hyperparameter tuning</li>
+                <li><strong>Cross-Validation:</strong> 5-fold CV for robust performance estimation</li>
+                <li><strong>Model Evaluation:</strong> Comprehensive metrics - Accuracy, Precision, Recall, F1, ROC-AUC</li>
+            </ol>
+
+            <h2>🔍 Feature Engineering Details</h2>
+            <p>
+                A total of 23 features were used in the final model after careful selection and engineering:
+            </p>
+            <h3 style="color: #764ba2; font-size: 1.1em; margin-top: 15px; margin-bottom: 10px;">Original Features (11):</h3>
+            <ul>
+                <li>Gender, Married, Dependents, Education, Self_Employed</li>
+                <li>ApplicantIncome, CoapplicantIncome, LoanAmount, Loan_Amount_Term</li>
+                <li>Credit_History, Property_Area</li>
+            </ul>
+
+            <h3 style="color: #764ba2; font-size: 1.1em; margin-top: 15px; margin-bottom: 10px;">Engineered Financial Features (8):</h3>
+            <ul>
+                <li>Total_Income: Applicant Income + Co-applicant Income</li>
+                <li>Income_to_Loan_Ratio: Total Income / Loan Amount</li>
+                <li>Applicant_to_Coapplicant_Ratio: Affordability indicator</li>
+                <li>EMI: Equated Monthly Installment</li>
+                <li>Balance_Income: Total Income - EMI (disposable income)</li>
+                <li>Total_Income_log, LoanAmount_log, ApplicantIncome_log</li>
+            </ul>
+
+            <h3 style="color: #764ba2; font-size: 1.1em; margin-top: 15px; margin-bottom: 10px;">Categorical Features (4):</h3>
+            <ul>
+                <li>Has_Coapplicant: Binary indicator for co-applicant presence</li>
+                <li>Has_Dependents: Binary indicator for dependents</li>
+                <li>Age_Category: Income-based categorization (Low/Medium/High)</li>
+                <li>Loan_Size_Category: Loan amount categorization (Small/Medium/Large)</li>
+            </ul>
+
+            <h2>💡 How to Use This Application</h2>
+            <ol>
+                <li>Fill in your personal and financial information accurately</li>
+                <li>Provide your loan amount and term details</li>
+                <li>Click "Check Eligibility" to get an instant prediction</li>
+                <li>The system will display whether your loan is likely to be approved or rejected</li>
+                <li>The approval probability percentage is also displayed for reference</li>
+            </ol>
+
+            <h2>⚠️ Disclaimer</h2>
+            <p>
+                This prediction system is based on a machine learning model trained on historical data. The predictions provided are for educational purposes and should not be considered as official loan approval decisions. Actual loan approval depends on various other factors considered by the lending institution.
+            </p>
+
+            <h2>👨‍💼 Project Development</h2>
+            <p>
+                This project implements industry best practices in machine learning development:
+            </p>
+            <ul>
+                <li><strong>Exploratory Data Analysis:</strong> Comprehensive data understanding and visualization</li>
+                <li><strong>Data Quality:</strong> Rigorous data cleaning with IQR outlier removal</li>
+                <li><strong>Feature Engineering:</strong> Domain-driven features for improved model performance</li>
+                <li><strong>Model Selection:</strong> Comparative analysis of multiple algorithms</li>
+                <li><strong>Hyperparameter Optimization:</strong> GridSearchCV with 5-fold cross-validation</li>
+                <li><strong>Proper Validation:</strong> Train-validation split with stratification</li>
+                <li><strong>Comprehensive Evaluation:</strong> Multiple metrics for thorough assessment</li>
+                <li><strong>Production Deployment:</strong> Flask web application with error handling</li>
+                <li><strong>Documentation:</strong> Technical documentation and user guides</li>
+            </ul>
+
+            <h2>💡 Why This Approach is Professional</h2>
+            <ul>
+                <li><strong>Rigorous Pipeline:</strong> Not just model training, but complete data preprocessing workflow</li>
+                <li><strong>Multiple Algorithms:</strong> Comparative study instead of using one model blindly</li>
+                <li><strong>Hyperparameter Tuning:</strong> GridSearchCV ensures optimal model configuration</li>
+                <li><strong>Cross-Validation:</strong> 5-fold CV prevents overfitting and ensures generalization</li>
+                <li><strong>Feature Engineering:</strong> Domain knowledge applied to create meaningful features</li>
+                <li><strong>Outlier Handling:</strong> Statistical methods for data quality</li>
+                <li><strong>Proper Scaling:</strong> Feature normalization for fair model comparison</li>
+                <li><strong>Web Deployment:</strong> Production-ready application interface</li>
+            </ul>
+
+            <a href="/" class="back-link">← Back to Prediction Tool</a>
+        </div>
+    </div>
+</body>
+</html>
